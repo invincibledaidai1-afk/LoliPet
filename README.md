@@ -1,10 +1,14 @@
 # 萝莉桌宠
 
+**[下载 Windows 版（ZIP，包含 LoliPet.exe）](https://github.com/invincibledaidai1-afk/LoliPet/releases/download/v1.0.0/LoliPet-v1.0.0-Windows.zip)**
+
 一个 Windows 桌宠应用。角色会眨眼，点击时会回弹并弹出圆形对话框，还可以在整点提醒喝水。
 
 ## 下载与运行
 
-从 [GitHub Releases](https://github.com/invincibledaidai1-afk/LoliPet/releases/latest) 下载 Windows ZIP，解压到可写的文件夹，然后双击 `LoliPet.exe`。首次运行时，桌宠会出现在屏幕右下角。
+下载上方的 Windows ZIP，解压到可写的文件夹，再双击 `LoliPet.exe`。首次运行时，桌宠会出现在屏幕右下角。
+
+也可以在仓库文件列表里下载 [`LoliPet.exe`](LoliPet.exe)，或用 **Code → Download ZIP** 下载包含 exe 和源码的整套项目。
 
 | 操作 | 效果 |
 | --- | --- |
